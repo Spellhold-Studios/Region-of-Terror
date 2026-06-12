@@ -3,9 +3,9 @@ BACKUP ~weidu_external/backup/RoT~
 // AUTHOR ~Gilgamesh, King Diamond (WeiDU conversion)~
 SUPPORT ~http://www.shsforums.net/forum/168-region-of-terror/ or https://github.com/Spellhold-Studios/Region-of-Terror/issues~
 
-VERSION ~pre-v6.0-30.12.26~
+VERSION ~pre-v6.0-02.01.27~
 
-README 
+README
 	~rot/readme/rot-readme-%LANGUAGE%.html~
 	~rot/readme/rot-readme-%LANGUAGE%.pdf~
 	~rot/readme/rot-readme-%LANGUAGE%.txt~
