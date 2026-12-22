@@ -120,6 +120,12 @@ LANGUAGE ~Simplified Chinese (retranslation By Lzw104522773)~
 		 ~RoT/Language/schinese/journal.tra~
 		 ~RoT/Language/schinese/setup.tra~
 
+LANGUAGE ~Polish (by Stars of Mystra (SoM), part of Children of Bhaal (CoB) Clan)~
+	     ~Polish~
+	     ~RoT/Language/Polish/scripts.tra~
+	     ~RoT/Language/Polish/journal.tra~
+	     ~RoT/Language/Polish/setup.tra~
+
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////                                                  \\\\\
@@ -1572,6 +1578,10 @@ END
 
 MKDIR ~%workspace%/Language/%LANGUAGE%/Ogg1~
 
+// for other languages
+ACTION_BASH_FOR ~%MOD_FOLDER%/Language/%LANGUAGE%/Ogg1~ ~^.+\.ogg$~ BEGIN
+    COPY ~%BASH_FOR_FILESPEC%~ ~%workspace%/Language/%LANGUAGE%/Ogg1~
+END
 
 ACTION_BASH_FOR ~%MOD_FOLDER%/Language/English/Ogg1~ ~^.+\.ogg$~ BEGIN
 	  ACTION_IF NOT FILE_EXISTS ~%workspace%/Language/%LANGUAGE%/Ogg1/%BASH_FOR_FILE%~ BEGIN
