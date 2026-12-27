@@ -13,7 +13,7 @@
 
 
 **Author:** Gilgamesh (Pekka Syrjänen)  
-**Mod Forum:** <a href="http://www.shsforums.net/forum/168-region-of-terror/">Region of Terror</a>  
+**Mod Forum:** <a href="http://www.shsforums.net/forum/168-region-of-terror/">Region of Terror</a>
 
 
 [Read the mod's readme](http://spellholdstudios.github.io/readmes/rot-readme-english.html).
@@ -255,11 +255,25 @@ This component installs additional spells for wizards.
 - MindFlayer (for creating two areas for the mod).
 - Nullsoft Inc (for providing the installer maker).
 - Andrés Bernardi ("Cuervo_br"): <a href="http://www.geocities.com/rotmod2003/">website</a> designer.
+- Cuttooth (for its beautiful alternative Maribur area).
 - Version 2.0:
   - Badgert and Serdrick from <a href="http://aerie-ru.info">A.E.R.I.E team</a>: additional help.
   - King Diamond: WeiDU conversion, bug fixing...
 - German translation: Gerri, Telperion, Leonardo Watson.
 - Russian translation: aerie-ru.info team (Alex, Alina, Badgert, Mercuzium, Serkos and Sviatozar).
+- Polish translation: Stars of Mystra, part of Children of Bhaal Clan (morgan, Marlong, Kirara, chisette, gumilka, Wszelak and others)
+- Polish voice actors:
+  - anoim2666: coordination
+  - Joshua Szpilarski: Drizzt Do'Urden
+  - Hubert Chiron Sawicki: Artemis Entreri
+  - Tomasz Świątek: Jarlaxle
+  - Villentretenmetrh: Wulfgar
+  - Folloutman: Bruenor
+  - Sebastian Jankowski: Randall
+  - Ytna: Catti-Brie
+  - Rafał Skoczewski: Regis and narrator
+  - Jakub Kondrat: Olmar
+  - Krzysiek Taborski: Talavan
 - Everyone else from the <a href="http://gibberlings3.net/forums/">The Gibberlings Three</a>, <a href="http://www.shsforums.net/">Spellhold Studios</a> forums, and the other Infinity Engine gaming and modding communities who offered their help and support.
 
 ## 
@@ -325,6 +339,10 @@ By Weigo:
 - Switched to UTF-8 translations.
 - Added new Wizard Spells component.
 - Fixed unexisting Wizard Spells (WIZARD_OTTO_IRRESISTIBLE_DANCE and WIZARD_FOG_CLOUD)
+
+By morgan:
+
+- Added Polish translation (by morgan, Marlong, Kirara, chisette, gumilka, Wszelak and others) and voiceover (anoim2666, Joshua Szpilarski, Hubert Chiron Sawicki, Tomasz Świątek, Villentretenmetrh, Folloutman, Sebastian Jankowski, Ytna, Rafał Skoczewski, Jakub Kondrat, Krzysiek Taborski).
 
 By Lzw104522773:
 
