@@ -326,6 +326,7 @@ By Roberciiik:
 - Added journal entries for quest lines:
   - Ice Temple Monk's Puzzle
 - Removed unused levers triggers in Ice Temple outdoor area (RA5601).
+- Removed duplicated unique hammer from Gangollayah inventory.
 - Fixed original Drizzt Encounter bug introduced in version 5.0.
 - Fixed endless loop of Pip & Brundor forge cutscene.
 - Fixed player return coordinates after second cutscene.
