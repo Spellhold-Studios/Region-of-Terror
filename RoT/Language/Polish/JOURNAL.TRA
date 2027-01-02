@@ -897,3 +897,19 @@ Odnaleźliśmy Henryka i zabraliśmy go na spotkanie z duchem. Stało się oczyw
 @573332 = ~Smocze Sanktuarium
 
 Odnaleźliśmy to miejsce. Może powinniśmy się tu trochę rozejrzeć.~
+
+////////////////
+// New for v6 //
+////////////////
+
+@580000 = ~Zagadka mnicha
+
+Rozmawialiśmy z duchem mnicha, który zechciał, abyśmy zagrali z nim w małą grę, zanim zezwoli nam na zejście po schodach w dół. Należy poprzestawiać klejnoty i poukładać je na odpowiednich łóżkach w pokoju na południu stąd. Ze wskazówek mnicha wynika, że kolory nocy i dnia, mają leżeć obok siebie, na południe od innego koloru. Gdy wejdzie się do pokoju, po prawej stronie jest żółty. Jest tam grupa łóżek, dokładnie trzy. Dwa z nich zawierają klejnoty tego samego koloru, jasny i ciemny. Ostatnie zaś inny, jasny, nie ciemny. Pomiędzy czerwonym a żółtym znajduje się fioletowy. Pomiędzy jasnoczerwonym a jasnoniebieskim znajduje się zielony. Jasnoczerwony znajduje się w grupie dwóch łóżek.~
+
+@580001 = ~Zagadka mnicha
+
+Udało nam się rozwiązać układankę, a wejście do następnego poziomu tej świątyni stoi dla nas otworem.~
+
+@580002 = ~Zagadka mnicha
+
+Zabiliśmy mnicha... niestety przejście na niższy poziom pozostało zamknięte. Pytanie, czy jest jakiś inny sposób, aby dostać się na dół?~
